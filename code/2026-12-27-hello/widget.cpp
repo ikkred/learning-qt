@@ -7,14 +7,14 @@
 Widget::Widget(QWidget *parent)
     : QWidget(parent)
 {
-    setWindowTitle(QStringLiteral("Hello Qt 6"));
+    setWindowTitle(QStringLiteral("ikkred 的 Qt 学习窗口"));
     resize(360, 200);
 
     // 子控件都挂在 this 下，由对象树负责释放，不需要手动 delete
     m_label = new QLabel(QStringLiteral("点击按钮试试"), this);
     m_label->setAlignment(Qt::AlignCenter);
 
-    auto *button = new QPushButton(QStringLiteral("点我"), this);
+    auto *button = new QPushButton(QStringLiteral("记一次点击"), this);
 
     // 用布局管理器排布，避免手写 setGeometry 的绝对坐标
     auto *layout = new QVBoxLayout(this);
