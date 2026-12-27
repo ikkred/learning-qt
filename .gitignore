@@ -1,0 +1,35 @@
+# Qt / CMake 构建产物
+build/
+cmake-build-*/
+out/
+Debug/
+Release/
+
+# Qt Creator 本地配置
+*.user
+*.user.*
+CMakeLists.txt.user*
+
+# 编译中间产物
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.log
+~$*
